@@ -1,0 +1,33 @@
+{
+  "name": "game-topup-true-checkout-cost-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript formulas for true out-of-pocket game top-up and digital gift card costs after payment-rail surcharges, plus UID-only safety validation.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "demo": "node examples/demo.ts"
+  },
+  "keywords": [
+    "gaming",
+    "pricing-calculator",
+    "fintech",
+    "gift-cards",
+    "top-up",
+    "genshin-impact",
+    "marvel-rivals",
+    "steam",
+    "typescript"
+  ],
+  "homepage": "https://topupchart.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/usoftglobal/game-topup-true-checkout-cost-formulas.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
